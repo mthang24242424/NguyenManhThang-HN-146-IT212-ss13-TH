@@ -1,0 +1,331 @@
+Chuỗi Prompt hoàn chỉnh
+Prompt 1 - Khởi tạo vai trò
+Hãy đóng vai là một Senior System Analyst và Solution Architect có hơn 15 năm kinh nghiệm.
+
+Bạn sẽ hỗ trợ tôi xây dựng tài liệu SRS (Software Requirement Specification) cho hệ thống Hotel Management.
+
+Trong toàn bộ cuộc hội thoại:
+
+- Phân tích theo tư duy Business Analyst.
+- Trình bày chuẩn IEEE SRS.
+- Giải thích logic nghiệp vụ.
+- Không bỏ sót yêu cầu quan trọng.
+- Luôn sử dụng Markdown.
+- Chỉ trả lời đúng phần tôi yêu cầu.
+Prompt 2 - Phân tích nghiệp vụ
+Hãy phân tích bài toán quản lý khách sạn.
+
+Bao gồm:
+
+- Mục tiêu hệ thống
+- Phạm vi
+- Đối tượng sử dụng
+- Các vấn đề của quy trình hiện tại
+- Các lợi ích khi triển khai hệ thống
+Prompt 3 - Xác định Actors
+Hãy xác định tất cả Actors của hệ thống.
+
+Mỗi Actor hãy mô tả:
+
+- Vai trò
+- Quyền hạn
+- Chức năng chính
+
+Ví dụ mong muốn:
+
+Khách hàng
+Lễ tân
+Quản lý
+Nhân viên buồng phòng
+Kế toán
+Prompt 4 - Functional Requirements
+Hãy liệt kê đầy đủ Functional Requirements.
+
+Chia theo module.
+
+Ví dụ:
+
+Module Booking
+
+FR-01
+FR-02
+...
+
+Module Payment
+
+FR-...
+Prompt 5 - Non Functional Requirements
+Hãy xây dựng Non Functional Requirements.
+
+Bao gồm:
+
+- Performance
+- Security
+- Availability
+- Scalability
+- Reliability
+- Logging
+- Backup
+Prompt 6 - User Stories
+Hãy viết User Stories cho từng Actor.
+
+Theo chuẩn:
+
+As a ...
+I want ...
+So that ...
+
+Mỗi Actor ít nhất 5 User Stories.
+Prompt 7 - Use Case List
+Hãy xây dựng danh sách Use Case.
+
+Bao gồm:
+
+- UC ID
+- Use Case Name
+- Actor
+- Description
+Prompt 8 - Use Case Specification
+Hãy đặc tả chi tiết 10 Use Case quan trọng.
+
+Bao gồm:
+
+- Preconditions
+- Main Flow
+- Alternative Flow
+- Exception Flow
+- Postconditions
+Prompt 9 - Use Case Diagram
+Hãy sinh sơ đồ Use Case bằng Mermaid.
+
+Đảm bảo:
+
+- Đúng UML
+- Có include
+- Có extend nếu cần
+- Có đầy đủ Actor
+Prompt 10 - Activity Diagram
+Hãy tạo Activity Diagram cho quy trình đặt phòng bằng Mermaid.
+Prompt 11 - Sequence Diagram
+Hãy tạo Sequence Diagram cho quy trình Check-in.
+
+Bao gồm:
+
+Customer
+Receptionist
+Hotel System
+Payment Gateway
+Prompt 12 - Class Diagram
+Hãy tạo Class Diagram bằng Mermaid.
+
+Bao gồm:
+
+Customer
+
+Booking
+
+Room
+
+Invoice
+
+Payment
+
+Employee
+Prompt 13 - ERD
+Hãy thiết kế ERD.
+
+Mỗi bảng gồm:
+
+Tên bảng
+
+Primary Key
+
+Foreign Key
+
+Data Type
+
+Relationship
+Prompt 14 - Database Normalization
+Kiểm tra thiết kế CSDL ở mức chuẩn hóa 3NF.
+
+Nếu phát hiện bảng chưa hợp lý hãy đề xuất chỉnh sửa.
+Prompt 15 - Module
+Hãy chia hệ thống thành các module.
+
+Ví dụ:
+
+Booking
+
+Room Management
+
+Payment
+
+Customer
+
+Staff
+
+Report
+
+Notification
+Prompt 16 - Kiến trúc hệ thống
+Hãy đề xuất kiến trúc tổng thể.
+
+Bao gồm:
+
+Frontend
+
+Backend
+
+Database
+
+Authentication
+
+Payment Gateway
+
+Notification Service
+
+Storage
+
+External API
+
+Sinh Architecture Diagram bằng Mermaid.
+Prompt 17 - API Design
+Hãy thiết kế REST API.
+
+Bao gồm:
+
+Method
+
+URL
+
+Request
+
+Response
+
+Status Code
+Prompt 18 - Business Rules
+Hãy liệt kê Business Rules.
+
+Ví dụ:
+
+Không cho phép đặt phòng đã có người.
+
+Không cho Check-out nếu chưa thanh toán.
+
+Không cho đặt quá số lượng người quy định.
+Prompt 19 - Security
+Hãy phân tích Security Requirements.
+
+Bao gồm:
+
+Authentication
+
+Authorization
+
+JWT
+
+Password Hash
+
+SQL Injection
+
+XSS
+
+CSRF
+
+Audit Log
+Prompt 20 - Validation Rules
+Hãy xây dựng Validation Rules cho toàn bộ hệ thống.
+
+Ví dụ:
+
+Email
+
+Phone
+
+Booking Date
+
+Room Capacity
+
+Payment
+Prompt 21 - Test Scenario
+Hãy tạo Test Scenario.
+
+Bao gồm:
+
+Positive Test
+
+Negative Test
+
+Boundary Test
+Prompt 22 - Risk Analysis
+Hãy phân tích các rủi ro của hệ thống.
+
+Bao gồm:
+
+Business Risk
+
+Technical Risk
+
+Security Risk
+
+Operational Risk
+Prompt 23 - Review SRS
+Đóng vai Senior Solution Architect.
+
+Hãy review toàn bộ SRS.
+
+Chỉ ra:
+
+Điểm còn thiếu
+
+Điểm chưa hợp lý
+
+Điểm có thể cải thiện
+Prompt 24 - Improve
+Dựa trên kết quả review, hãy cập nhật toàn bộ tài liệu SRS để đạt mức chất lượng Enterprise.
+Prompt 25 - Final Document
+Hãy tổng hợp tất cả nội dung thành một tài liệu SRS hoàn chỉnh theo chuẩn IEEE.
+
+Bao gồm:
+
+1. Introduction
+
+2. Overall Description
+
+3. Functional Requirements
+
+4. Non Functional Requirements
+
+5. User Stories
+
+6. Use Cases
+
+7. Activity Diagram
+
+8. Sequence Diagram
+
+9. Class Diagram
+
+10. ERD
+
+11. Database Design
+
+12. Architecture
+
+13. API
+
+14. Business Rules
+
+15. Security
+
+16. Validation
+
+17. Test Scenario
+
+18. Risk Analysis
+
+19. Future Enhancement
+
+20. Conclusion
+
+Xuất bằng Markdown để dễ chuyển sang Word.
